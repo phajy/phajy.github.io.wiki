@@ -1,0 +1,1 @@
+This is a placeholder for a description of X-ray data analysis tasks relating to spectroscopy and timing for different missions. Will probably start with XMM-Newton spectroscopy.
