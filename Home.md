@@ -5,3 +5,7 @@ My plan is to put a range of documents here that might be helpful for those seek
 # [[Julia]]
 
 A lot of the software we use is written in Julia. The [[Julia]] section contains notes about Julia, benefits of the language, and how to get started.
+
+# [[Relativistic accretion discs]]
+
+An overview of accretion discs around black holes, with links to various review articles.
