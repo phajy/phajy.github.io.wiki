@@ -4,4 +4,4 @@ My plan is to put a range of documents here that might be helpful for those seek
 
 # [[Julia]]
 
-A lot of the software we use is written in Julia. The [[Julia]] section contains notes about Julia and how to get started.
+A lot of the software we use is written in Julia. The [[Julia]] section contains notes about Julia, benefits of the language, and how to get started.
