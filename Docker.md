@@ -4,7 +4,7 @@
 
 There are a number of astronomical software packages that are available as Docker containers. Here are some that I use.
 
-## HEASoft
+## HEASoft 6.33.2
 
 - HEASsoft is a package of High Energy Astrophysics Software used for the extraction, reduction, and analysis of X-ray data.
 - The current version of HEASoft is 6.33.2 (22 April 2024).
