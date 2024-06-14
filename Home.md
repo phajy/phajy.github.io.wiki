@@ -1,4 +1,4 @@
-Welcome to the [phajy.github.io](phajy.github.io) wiki!
+Welcome to the [phajy.github.io](https://phajy.github.io/) wiki!
 
 My plan is to put a range of documents here that might be helpful for those seeking an introduction to relativistic accretion discs and X-ray data analysis (both spectral and timing). The pages will likely be incomplete but you are encouraged to get in touch if you spot any omissions, have suggestions, fixes, or questions.
 
