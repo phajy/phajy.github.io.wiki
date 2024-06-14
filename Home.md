@@ -8,6 +8,14 @@ My plan is to put a range of documents here that might be helpful for those seek
 
 An overview of accretion discs around black holes, with links to various review articles.
 
+## [[Modelling relativistic discs]]
+
+_Currently a placeholder._
+
+## [[X‐ray data analysis]]
+
+_Currently a placeholder._
+
 # Software
 
 ## [[Julia]]
