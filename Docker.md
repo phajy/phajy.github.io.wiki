@@ -1,1 +1,31 @@
-This page is a placeholder for a description of how I use Docker to run HEASOFT and other packages.
+# Overview
+
+[Docker](https://www.docker.com/) is a tool that packages an application and all its dependencies into a container, making it easy to run consistently on any computer system. This solves lots of annoying problems with, e.g., inconsistent library versions and environments.
+
+There are a number of astronomical software packages that are available as Docker containers. Here are some that I use.
+
+## HEASoft
+
+- HEASsoft is a package of High Energy Astrophysics Software used for the extraction, reduction, and analysis of X-ray data.
+- The current version of HEASoft is 6.33.2 (22 April 2024).
+- More information can be found on the [HEASoft & Docker](https://heasarc.gsfc.nasa.gov/lheasoft/docker.html). This pages says, "Note that the HEASARC CALDB has been set up in your environment using the remote setting".
+
+### Mac installation and usage
+
+_Installation_
+
+With the Docker desktop running, proceeded as follows.
+
+```sh
+wget https://heasarc.gsfc.nasa.gov/FTP/software/lheasoft/release/heasoft-6.33.2docker0.98.tar
+tar xvf heasoft-6.33.2docker0.98.tar
+make
+```
+
+_Usage_
+
+```sh
+docker run --rm -it -v /Users/user1/data:/mydata heasoft:v6.33.2 tcsh
+```
+
+This will mount the host directory `/Users/user1/data` inside the container as `/mydata`.
