@@ -14,6 +14,10 @@ In this section I will add some favourite benefits of using Julia with links.
 - You can use [unicode in Julia](https://docs.julialang.org/en/v1/manual/unicode-input/) which sounds like a gimmick but actually being able to write equations with, e.g., $\Gamma$, $\alpha$, etc. in them makes readability much better and reduces the change of a transcription error when importing equations into code.
 - There are great packages such as [SciML: Open Source Software for Scientific Machine Learning](https://sciml.ai/) which open up a wealth of modern, sophisticated, high performance algorithms that you can use.
 
+# Some interesting packages
+
+- [Pluto.jl](https://plutojl.org/) has great interactive notebooks. You can set up sliders, buttons, etc. to interact with your notebook. You can change parameter values and the calculations and plots update accordintly.
+
 # Platform specific notes
 
 ## Mac
