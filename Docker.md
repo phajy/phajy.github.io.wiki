@@ -30,3 +30,14 @@ docker run --rm -it -e DISPLAY=host.docker.internal:0 -v /Users/user1/data:/myda
 ```
 
 With X11 and mounting the host directory `/Users/user1/data` inside the container as `/mydata`.
+
+So, for example, if you are in the working directory of the observational data you want to use you can do
+
+```sh
+/opt/X11/bin/xhost + 127.0.0.1
+docker run --rm -it -e DISPLAY=host.docker.internal:0 -v ${PWD}:/mydata heasoft:v6.33.2 tcsh
+cd /data
+xspec
+```
+
+and then analyse the data. Or, instead of `xspec` you could run `grppha`, or any other FTOOL / HEASoft command.
