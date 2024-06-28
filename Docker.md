@@ -31,6 +31,8 @@ docker run --rm -it -e DISPLAY=host.docker.internal:0 -v /Users/user1/data:/myda
 
 With X11 and mounting the host directory `/Users/user1/data` inside the container as `/mydata`.
 
+_Note_ in XQuartz settings under the security tab "Allow connections from network clients" needs to be checked.
+
 So, for example, if you are in the working directory of the observational data you want to analyse you can do the following
 
 ```sh
