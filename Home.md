@@ -10,7 +10,7 @@ An overview of accretion discs around black holes, with links to various review 
 
 ## [[Modelling relativistic discs]]
 
-_Currently a placeholder._
+An overview of relativistic accretion disc models, with links to various relevant articles.
 
 ## [[X‐ray data analysis]]
 
