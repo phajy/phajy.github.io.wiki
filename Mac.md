@@ -6,3 +6,4 @@ These are the main packages I have then installed.
 * A terminal emulator such as [iterm2](https://formulae.brew.sh/cask/iterm2#default) installed with `brew install --cask iterm2`.
 * Julia which you can install via [juliaup](https://formulae.brew.sh/formula/juliaup#default) which keeps your version of Julia up-to-date, installed with `brew install juliaup`.
 * If you need a LaTeX distribution you could usd [mactex](https://formulae.brew.sh/cask/mactex#default) but you might not need this if you're using Overleaf, for example. Installed with `brew install --cask mactex`.
+* You can install the Matrix collaboration client [element](https://formulae.brew.sh/cask/element#default) with `brew install --cask element`.
