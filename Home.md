@@ -25,3 +25,7 @@ A lot of the software we use is written in Julia. The [[Julia]] section contains
 ## [[Docker]]
 
 Docker is a tool that packages an application and all its dependencies into a container, making it easy to run consistently on any computer system.
+
+## [[Mac]]
+
+Some information about how I have set up my Mac. You might want to do things differently but I hope this helps.
