@@ -1,6 +1,4 @@
-## How I have set up my Mac
-
-I use [Homebrew](https://brew.sh/) as my package manager. You can then use this to install almost all of the research software you'll need, expect for specialist packages.
+This page contains some information about how I have set up my Mac. I use [Homebrew](https://brew.sh/) as my package manager. You can then use this to install almost all of the research software you'll need, expect for specialist packages.
 
 These are the main packages I have then installed.
 
