@@ -14,7 +14,7 @@ An overview of relativistic accretion disc models, with links to various relevan
 
 ## [[X‐ray data analysis]]
 
-_Currently a placeholder._
+Links to XMM data analysis gides.
 
 # Software
 
