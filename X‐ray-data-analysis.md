@@ -12,7 +12,7 @@ Notes on X-ray data analysis tasks relating to spectroscopy and timing for diffe
 
 Here's a walk through assuming your data set is called `pn_spec_grp.fits` and its header already point to the associated background, RMF, and ARF. The specific data set here is for the AGN MCG--6-30-15. The `ignore` commands exclude fitting the very low and high energy ranges where the instrument calibration is not good. `cps /xs` sets the plot device, and `setp e` sets the x-scale to be energy. `mo tbabs * pow` sets up the absorbed powerlaw model. You can use, e.g., `fit 100` for it to try 100 iterations before asking you to continue. `pl ld de` plots the log of the data with the $\Delta \chi$ residuals.
 
-```sh
+```
 xspec
 data pn_spec_grp.fits
 ignore 0.-0.5
@@ -20,9 +20,17 @@ ignore 10.-**
 cpd /xs
 setp e
 mo tbabs * pow
-     --- "Hit return a few times to choose default values"
+```
+
+Hit return a few times to choose default values.
+
+```
 fit
-     --- "When XSPEC says "Number of trials exceeded: continue fitting? hit y"
+```
+
+When XSPEC says "Number of trials exceeded: continue fitting?" hit y.
+
+```
 pl ld de
 ```
 
