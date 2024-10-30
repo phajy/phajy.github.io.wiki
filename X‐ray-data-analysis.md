@@ -1,9 +1,28 @@
 Notes on X-ray data analysis tasks relating to spectroscopy and timing for different missions.
 
-# XMM-Newton
+# Specific observatories
+
+## XMM-Newton
 
 - One starting point could be the [Streamlined ABC Guide](https://heasarc.gsfc.nasa.gov/docs/xmm/sl/intro.html) provided by [HEASARC](https://heasarc.gsfc.nasa.gov/).
 - Also see ESA's [XMM-SAS user guide](https://xmm-tools.cosmos.esa.int/external/xmm_user_support/documentation/sas_usg/USG/).
+
+# Data preparation
+
+You can group the data to a minimum number of counts per bin, for example, using `grppha` (see the [help file](https://heasarc.gsfc.nasa.gov/ftools/caldb/help/grppha.txt) or more information about [FTOOLS](https://heasarc.gsfc.nasa.gov/ftools/) in general). Here's an example of grouping data to a minimum of 20 counts per bin and setting some of the header keywords.
+
+```
+grppha
+input_file.fits
+output_file_grp.fits
+chkey BACKFILE background_pi.fits
+chkey RESPFILE rmf.fits
+chkey ANCRFILE arf.fits
+group min 20
+exit
+```
+
+When you read the `output_grp.fits` file into whatever fitting program you are using it should read in the grouping flags, as well as the background, RMF, and ARF files in the header.
 
 # XSPEC
 
