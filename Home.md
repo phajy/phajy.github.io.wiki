@@ -6,11 +6,15 @@ My plan is to put a range of documents here that might be helpful for those seek
 
 ## [[Relativistic accretion discs]]
 
-An overview of accretion discs around black holes, with links to various review articles.
+An overview of accretion discs around black holes, with links to papers.
 
-## [[Modelling relativistic discs]]
+## [[Relativistic disc spectra]]
 
-An overview of relativistic accretion disc models, with links to various relevant articles.
+An overview of relativistic accretion disc spectral models, with links to papers.
+
+## [[Relativistic disc timing]]
+
+An overview of relativistic accretion disc timing models, including power spectra, reverberation, and time lags, with links to papers.
 
 ## [[X‐ray data analysis]]
 
