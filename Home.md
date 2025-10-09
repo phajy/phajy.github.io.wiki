@@ -18,7 +18,7 @@ An overview of relativistic accretion disc timing models, including power spectr
 
 ## [[X‐ray data analysis]]
 
-Links to XMM data analysis gides.
+Links to X-ray data analysis guides. Currently includes XMM-Newton and NuSATR.
 
 # Software
 
