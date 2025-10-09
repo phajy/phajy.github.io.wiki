@@ -11,6 +11,10 @@ Notes on X-ray data analysis tasks relating to spectroscopy and timing for diffe
 
 - See the HEASARC [NuSTAR page](https://heasarc.gsfc.nasa.gov/docs/nustar/) which includes a link to the [analysis guide](https://heasarc.gsfc.nasa.gov/docs/nustar/analysis/) page which has a quick start guide.
 
+# Obtaining data from the archive
+
+- You can search for data and download it using the ["HEASARC Browse" interface](https://heasarc.gsfc.nasa.gov/db-perl//W3Browse/w3browse.pl)
+
 # Data preparation
 
 You can group the data to a minimum number of counts per bin, for example, using `grppha` (see the [help file](https://heasarc.gsfc.nasa.gov/ftools/caldb/help/grppha.txt) or more information about [FTOOLS](https://heasarc.gsfc.nasa.gov/ftools/) in general). Here's an example of grouping data to a minimum of 20 counts per bin and setting some of the header keywords.
