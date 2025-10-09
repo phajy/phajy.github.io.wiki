@@ -7,6 +7,10 @@ Notes on X-ray data analysis tasks relating to spectroscopy and timing for diffe
 - One starting point could be the [Streamlined ABC Guide](https://heasarc.gsfc.nasa.gov/docs/xmm/sl/intro.html) provided by [HEASARC](https://heasarc.gsfc.nasa.gov/).
 - Also see ESA's [XMM-SAS user guide](https://xmm-tools.cosmos.esa.int/external/xmm_user_support/documentation/sas_usg/USG/).
 
+## NuSTAR
+
+- See the HEASARC [NuSTAR page](https://heasarc.gsfc.nasa.gov/docs/nustar/) which includes a link to the [analysis guide](https://heasarc.gsfc.nasa.gov/docs/nustar/analysis/) page which has a quick start guide.
+
 # Data preparation
 
 You can group the data to a minimum number of counts per bin, for example, using `grppha` (see the [help file](https://heasarc.gsfc.nasa.gov/ftools/caldb/help/grppha.txt) or more information about [FTOOLS](https://heasarc.gsfc.nasa.gov/ftools/) in general). Here's an example of grouping data to a minimum of 20 counts per bin and setting some of the header keywords.
