@@ -29,3 +29,7 @@ My personal setup is on a Mac. Here are some details:
 - I also use `juliaup` to manage versions of Julia and to be alerted when there is a new release. Again, you can install this using Homebrew with `brew install juliaup`.
 - For software development and running Julia code I use [Visual Studio Code](https://code.visualstudio.com/). This allow you to, e.g., step through and execute Julia code one line at a time if you wish (a REPL; read–eval–print loop). I find that this development environment is really good, although alternative exist that some people may prefer.
 - There are [extensions for VS Code](https://marketplace.visualstudio.com/VSCode) for the Julia language, GitHub integration, etc.
+
+## Astro group linux server
+
+- You should be able to follow the [Mac and Linux](https://docs.julialang.org/en/v1/manual/installation/#Mac-and-Linux) instructions provided by Julia to install `juliaup` in your account
