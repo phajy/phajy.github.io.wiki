@@ -13,6 +13,12 @@ X-ray spectral fitting can also be used to test if the Kerr metric, used to desc
 - [Bambi (2022)](https://ui.adsabs.harvard.edu/abs/2022arXiv221005322B), "Testing Gravity with Black Hole X-Ray Data"
 - [Tanaka et al. (1995)](https://ui.adsabs.harvard.edu/abs/1995Natur.375..659T/abstract), "Gravitationally redshifted emission implying an accretion disk and massive black hole in the active galaxy MCG-6-30-15". A very convincing detection of a broad iron line in an active galactic nucleus using ASCA X-ray observations.
 
-# Links
+# Numerical models of relativistic spectral distortions
 
-[Gradus.jl](https://github.com/astro-group-bristol/Gradus.jl) relativistic ray tracing software written in [[Julia]] with accompanying [instructions](https://astro-group-bristol.github.io/Gradus.jl/dev/).
+## Gradus
+
+You can use the [Gradus.jl](https://github.com/astro-group-bristol/Gradus.jl) relativistic ray tracing software to model the effects of General Relativity on the emission spectra from the accretion disc. This is written in [[Julia]] with accompanying [instructions](https://astro-group-bristol.github.io/Gradus.jl/dev/).
+
+_Note_: if you run into an `ERROR: cannot find name corresponding to UUID` please see [this issue](https://github.com/astro-group-bristol/Gradus.jl/issues/221), as you need to fix the General Julia registry.
+
+
