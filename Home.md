@@ -33,3 +33,7 @@ Docker is a tool that packages an application and all its dependencies into a co
 ## [[Mac]]
 
 Some information about how I have set up my Mac. You might want to do things differently but I hope this helps.
+
+## [[Software notes]]
+
+General notes about various software packages, development tools, etc.
