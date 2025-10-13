@@ -1,3 +1,7 @@
+# Visual Studio Code
+
+I use [visual Studio Code](https://code.visualstudio.com/) as my editing environment. This has many useful plugins so you can, e.g., execute code line-by-line, and manage Git repositories.
+
 # Git / GitHub
 
 Git is a great way to version control your software and manage collaboration with others.
