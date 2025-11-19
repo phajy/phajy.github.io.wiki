@@ -16,5 +16,6 @@ Above the accretion disc is a very hot, tenuous corona, that must be continuousl
 
 # Review articles
 
+- "Supermassive Black Holes in X-Rays: From Standard Accretion to Extreme Transients" [Kara and García](https://ui.adsabs.harvard.edu/abs/2025ARA%26A..63..379K/abstract)
 - "Fluorescent iron lines as a probe of astrophysical black hole systems" by [Reynolds and Nowak (2003)](https://ui.adsabs.harvard.edu/abs/2003PhR...377..389R/abstract)
 - "Measuring Black Hole Spin Using X-Ray Reflection Spectroscopy" by [Reynolds (2014)](https://ui.adsabs.harvard.edu/abs/2014SSRv..183..277R)
