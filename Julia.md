@@ -5,6 +5,7 @@ Much of the software that we use is written in Julia. This is a relatively new p
 - Here is the homepage of [The Julia Programming Language](https://julialang.org/)
 - The homepage has a tab, [Learn](https://julialang.org/learning/), with many Julia getting started guides.
 - There are several books including [Think Julia](https://benlauwens.github.io/ThinkJulia.jl/latest/book).
+- MIT Open Course [Introduction to Computational Thinking with Julia](https://ocw.mit.edu/courses/18-s190-introduction-to-computational-thinking-with-julia-with-applications-to-modeling-the-covid-19-pandemic-spring-2020/) and also the [Computational Thinking](https://computationalthinking.mit.edu/) site
 
 # Benefits of Julia
 
