@@ -1,21 +1,21 @@
 Notes on X-ray data analysis tasks relating to spectroscopy and timing for different missions.
 
-# Specific observatories
+## Specific observatories
 
-## XMM-Newton
+### XMM-Newton
 
 - One starting point could be the [Streamlined ABC Guide](https://heasarc.gsfc.nasa.gov/docs/xmm/sl/intro.html) provided by [HEASARC](https://heasarc.gsfc.nasa.gov/).
 - Also see ESA's [XMM-SAS user guide](https://xmm-tools.cosmos.esa.int/external/xmm_user_support/documentation/sas_usg/USG/).
 
-## NuSTAR
+### NuSTAR
 
 - See the HEASARC [NuSTAR page](https://heasarc.gsfc.nasa.gov/docs/nustar/) which includes a link to the [analysis guide](https://heasarc.gsfc.nasa.gov/docs/nustar/analysis/) page which has a quick start guide.
 
-# Obtaining data from the archive
+## Obtaining data from the archive
 
 - You can search for data and download it using the ["HEASARC Browse" interface](https://heasarc.gsfc.nasa.gov/db-perl//W3Browse/w3browse.pl)
 
-# Data preparation
+## Data preparation
 
 You can group the data to a minimum number of counts per bin, for example, using `grppha` (see the [help file](https://heasarc.gsfc.nasa.gov/ftools/caldb/help/grppha.txt) or more information about [FTOOLS](https://heasarc.gsfc.nasa.gov/ftools/) in general). Here's an example of grouping data to a minimum of 20 counts per bin and setting some of the header keywords.
 
@@ -32,7 +32,7 @@ exit
 
 When you read the `output_grp.fits` file into whatever fitting program you are using it should read in the grouping flags, as well as the background, RMF, and ARF files in the header.
 
-# XSPEC
+## XSPEC
 
 - Many astronomers use XSPEC for fitting spectra. Here's an example walkthrough for loading some XMM data and fitting it with a simple absorbed power-law model.
 - To run XSPEC on the group's computers see our [local documentation](https://www.star.bris.ac.uk/local/) (UOB access only) for information on how to set up the paths and initialise [HEASOFT](https://www.star.bris.ac.uk/local/notes/heasoft.html).
@@ -67,6 +67,6 @@ You should get a plot like this
 
 Not a great fit, but this shows that your data extraction and XSPEC are working.
 
-# SpectralFitting.jl
+## SpectralFitting.jl
 
 Fergus has been developing [SpectralFitting.jl](https://github.com/fjebaker/SpectralFitting.jl) that is a Julia-based spectral fitting package. I'll add some more information here soon, but in the meantime you can look at the [documentation](https://fjebaker.github.io/SpectralFitting.jl/dev/).
