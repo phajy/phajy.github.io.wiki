@@ -1,7 +1,3 @@
-_Work in progress_
-
-# Introduction
-
 ![Black hole accretion disc.](https://github.com/phajy/phajy.github.io/assets/9975215/d4513e90-4bb8-4ea7-92cc-661e8a8af694)
 
 _Artist's impression of an accretion disc around a black hole (credit: NASA / JPL-Caltech)_
@@ -14,7 +10,7 @@ Fundamentally, these types of thin disc accretion flows are very efficient at co
 
 Above the accretion disc is a very hot, tenuous corona, that must be continuously energised by the accretion disc. One model is that the corona is powered by magnetic reconnection, i.e., sudden reconfigurations of the magnetic field geometry, which provide a burst of power that accelerates electrons up to relativistic speeds in the corona. This hot corona can then up-scatter photons from the disc to X-ray energies via inverse-Compton scattering, a process in which relativistic electrons with Lorentz factor $\gamma$ boost the energy of photons from the disc by a factor $\gamma^2$ (this is the opposite of normal Compton scattering where the photons lose energy to the electrons). This means that the corona is a powerful source of continuum X-rays above the disc. However, due to the stochastic nature of the magnetic reconnection events the corona is often observed to be highly variable on very short timescales (meaning it is quite compact and close to the black hole).
 
-# Review articles
+## Review articles
 
 - "Supermassive Black Holes in X-Rays: From Standard Accretion to Extreme Transients" by [Kara and García (2025)](https://ui.adsabs.harvard.edu/abs/2025ARA%26A..63..379K/abstract)
 - "Fluorescent iron lines as a probe of astrophysical black hole systems" by [Reynolds and Nowak (2003)](https://ui.adsabs.harvard.edu/abs/2003PhR...377..389R/abstract)
