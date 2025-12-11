@@ -26,7 +26,7 @@ Links to X-ray data analysis guides. Currently includes XMM-Newton and NuSATR.
 
 A lot of the software we use is written in Julia. The [[Julia]] section contains notes about Julia, benefits of the language, and how to get started.
 
-## [[Docker]]
+### [[Docker]]
 
 Docker is a tool that packages an application and all its dependencies into a container, making it easy to run consistently on any computer system.
 
