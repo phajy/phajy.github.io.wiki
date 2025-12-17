@@ -45,3 +45,9 @@ export HEADAS=/Users/phajy/Software/heasoft-6.36/aarch64-apple-darwin24.6.0
 source $HEADAS/headas-init.sh
 ```
 
+To get PyXspec working I had to make sure that `PYTHON_INC` and `PYTHON_LIB` were set correctly in the `hmakerc` file (see [Build and Install PyXspec](https://heasarc.gsfc.nasa.gov/docs/software/xspec/python/html/buildinstall.html) instructions) which, for me, was as follows.
+
+```
+PYTHON_INC="-I/opt/homebrew/opt/python@3.13/Frameworks/Python.framework/Versions/3.13/include/python3.13"
+PYTHON_LIB="-L/opt/homebrew/opt/python@3.13/Frameworks/Python.framework/Versions/3.13/lib -lpython3.13"
+```
