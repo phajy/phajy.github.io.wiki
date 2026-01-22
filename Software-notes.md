@@ -1,3 +1,8 @@
+## Tips and tricks
+
+- The [One Good Tutorial](https://onegoodtutorial.org/) has great tips for best practice when developing software.
+- Those of us with a Bristol connection can attend the weekly [developer group](https://github.com/astro-group-bristol/developer-group).
+
 ## Visual Studio Code
 
 I use [visual Studio Code](https://code.visualstudio.com/) as my editing environment. This has many useful plugins so you can, e.g., execute code line-by-line, and manage Git repositories.
