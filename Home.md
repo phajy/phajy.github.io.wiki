@@ -16,7 +16,7 @@ An overview of relativistic accretion disc spectral models, with links to papers
 
 An overview of relativistic accretion disc timing models, including power spectra, reverberation, and time lags, with links to papers.
 
-### [[X‐ray data analysis]]
+### [[X-ray data analysis]]
 
 Links to X-ray data analysis guides. Currently includes XMM-Newton and NuSATR.
 

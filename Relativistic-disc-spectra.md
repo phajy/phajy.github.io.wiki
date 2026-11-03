@@ -18,10 +18,13 @@ You can use the [Gradus.jl](https://github.com/astro-group-bristol/Gradus.jl) re
 
 ### relxill
 
-One of the most well established models of relativistically blurred reflection is [relxill](https://www.sternwarte.uni-erlangen.de/~dauser/research/relxill/index.html).
+One of the most well established models of relativistically blurred reflection is [relxill](https://www.sternwarte.uni-erlangen.de/~dauser/research/relxill/index.html). This includes the relativistic ray tracing routines Thomas Dauser combined with Javier García's [XILLVER](https://sites.srl.caltech.edu/~javier/xillver/) rest-frame reflection code. There are many XILLVER papers, several of which are listed in the [Papers](#papers) section below.
 
 ## Papers
 
 - [Baker & Young (2025)](https://ui.adsabs.harvard.edu/abs/2026MNRAS.545f1770B), "GRADUS.JL: spacetime-agnostic general relativistic ray-tracing for X-ray spectral modelling"
 - [Bambi (2022)](https://ui.adsabs.harvard.edu/abs/2022arXiv221005322B), "Testing Gravity with Black Hole X-Ray Data"
+- [Garcia & Kallman (2010)](https://ui.adsabs.harvard.edu/abs/2010ApJ...718..695G/abstract), "X-ray Reflected Spectra from Accretion Disk Models. I. Constant Density Atmospheres"
+- [Garcia et al. (2013)](https://ui.adsabs.harvard.edu/abs/2013ApJ...768..146G/abstract), "X-Ray Reflected Spectra from Accretion Disk Models. III. A Complete Grid of Ionized Reflection Calculations"
+- [Garcia et al. (2014)](https://ui.adsabs.harvard.edu/abs/2014ApJ...782...76G/abstract), "Improved Reflection Models of Black Hole Accretion Disks: Treating the Angular Distribution of X-Rays"
 - [Tanaka et al. (1995)](https://ui.adsabs.harvard.edu/abs/1995Natur.375..659T/abstract), "Gravitationally redshifted emission implying an accretion disk and massive black hole in the active galaxy MCG-6-30-15". A very convincing detection of a broad iron line in an active galactic nucleus using ASCA X-ray observations.

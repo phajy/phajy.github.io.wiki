@@ -69,4 +69,5 @@ Not a great fit, but this shows that your data extraction and XSPEC are working.
 
 ## SpectralFitting.jl
 
-Fergus has been developing [SpectralFitting.jl](https://github.com/fjebaker/SpectralFitting.jl) that is a Julia-based spectral fitting package. I'll add some more information here soon, but in the meantime you can look at the [documentation](https://fjebaker.github.io/SpectralFitting.jl/dev/).
+Fergus Baker has been leading the development of [SpectralFitting.jl](https://github.com/JuliaAstro/SpectralFitting.jl) that is a Julia-based spectral fitting package. I'll add some more information here soon, but in the meantime you can look at the [documentation](https://juliaastro.org/SpectralFitting/stable/).
+
