@@ -5,3 +5,7 @@ Observing thees time delays is difficult, and this usually needs to be done in F
 ## Review articles
 
 - "X-ray reverberation around accreting black holes" by [Uttley at al. (2023)](https://ui.adsabs.harvard.edu/abs/2014A%26ARv..22...72U/abstract)
+
+## Papers
+
+- [Fabian et al. (2009)](https://ui.adsabs.harvard.edu/abs/2009Natur.459..540F/abstract), "Broad line emission from iron K- and L-shell transitions in the active galaxy 1H0707-495"
