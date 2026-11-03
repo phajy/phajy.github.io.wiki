@@ -4,17 +4,24 @@ The simplest (but not necessarily realistic!) model of a relativistic accretion 
 
 X-ray spectral fitting can also be used to test if the Kerr metric, used to describe spinning black holes, provides a good description of the spacetime close to a black hole. A review article describing this approach is provided by [Bambi (2022)](https://ui.adsabs.harvard.edu/abs/2022arXiv221005322B).
 
-## Papers
-
-- [Bambi (2022)](https://ui.adsabs.harvard.edu/abs/2022arXiv221005322B), "Testing Gravity with Black Hole X-Ray Data"
-- [Tanaka et al. (1995)](https://ui.adsabs.harvard.edu/abs/1995Natur.375..659T/abstract), "Gravitationally redshifted emission implying an accretion disk and massive black hole in the active galaxy MCG-6-30-15". A very convincing detection of a broad iron line in an active galactic nucleus using ASCA X-ray observations.
-
 ## Numerical models of relativistic spectral distortions
 
 ### Gradus
 
-You can use the [Gradus.jl](https://github.com/astro-group-bristol/Gradus.jl) relativistic ray tracing software to model the effects of General Relativity on the emission spectra from the accretion disc. This is written in [[Julia]] with accompanying [instructions](https://astro-group-bristol.github.io/Gradus.jl/dev/).
+You can use the [Gradus.jl](https://github.com/astro-group-bristol/Gradus.jl) relativistic ray tracing software to model the effects of General Relativity on the emission spectra from the accretion disc. This is written in [[Julia]] with accompanying [instructions](https://astro-group-bristol.github.io/Gradus.jl/dev/). Gradus is quiet general and can work with many different spacetimes, disc geometries, and corona geometries. More details in [Baker & Young (2025)](https://ui.adsabs.harvard.edu/abs/2026MNRAS.545f1770B).
 
-_Note_: if you run into an `ERROR: cannot find name corresponding to UUID` please see [this issue](https://github.com/astro-group-bristol/Gradus.jl/issues/221), as you need to fix the General Julia registry.
+> **Note:** if you run into an `ERROR: cannot find name corresponding to UUID` please see [this issue](https://github.com/astro-group-bristol/Gradus.jl/issues/221), as you need to fix the General Julia registry.
 
+### kerrz
 
+[Fergus Baker](https://cosroe.com/) has also written a Kerr metric specific ray tracer (perhaps a ray solver might be a more appropriate description) that is incredibly fast and increasingly flexible. Well worth checking out the [kerrz](https://cosroe.com/kerrz/) package.
+
+### relxill
+
+One of the most well established models of relativistically blurred reflection is [relxill](https://www.sternwarte.uni-erlangen.de/~dauser/research/relxill/index.html).
+
+## Papers
+
+- [Baker & Young (2025)](https://ui.adsabs.harvard.edu/abs/2026MNRAS.545f1770B), "GRADUS.JL: spacetime-agnostic general relativistic ray-tracing for X-ray spectral modelling"
+- [Bambi (2022)](https://ui.adsabs.harvard.edu/abs/2022arXiv221005322B), "Testing Gravity with Black Hole X-Ray Data"
+- [Tanaka et al. (1995)](https://ui.adsabs.harvard.edu/abs/1995Natur.375..659T/abstract), "Gravitationally redshifted emission implying an accretion disk and massive black hole in the active galaxy MCG-6-30-15". A very convincing detection of a broad iron line in an active galactic nucleus using ASCA X-ray observations.
