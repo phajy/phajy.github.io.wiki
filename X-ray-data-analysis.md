@@ -32,6 +32,19 @@ exit
 
 When you read the `output_grp.fits` file into whatever fitting program you are using it should read in the grouping flags, as well as the background, RMF, and ARF files in the header.
 
+## Fitting algorithms
+
+A theoretical spectral model can be compared to X-ray data by "folding" the model through the instrument response. This needs to be done because the observed spectram cannot be uniquely inverted (for example, different incoming photon energies might result in the same detector response because it is probabalistic). The folded model can be comapred to the data to generate a statistic such as a $\chi^2$ value where a smaller value of the statistic represents a better fit (although the data can be "overfit" if the model is implausible good given the noise in the data). The job of a fitting algorithm is to adjust the model's knobs (e.g., photon index and normalisation for a powerlaw) to find a range of parameters that provide a statistically acceptable description of the spectrum. There are many ways of doing this. The simplest models are gradient descent models that go "downhill" in the statistic space unitl they arrive at a minimum, but this might not be a global minimum. More sophisticated algorithms are better at not getting trapped in loacl minima and more rigorously exploring a multi-dimensional parameters space. To make things even more difficult, model evaluations can be quite slow, so efficiency is important. Bayesian and Markov-Chain Monte-Carlo methods are often exmployed.
+
+### MCMC
+
+Here are some Markov-Chain Monte-Carlo resources.
+
+- A paper by [Hogg & Foreman-Mackey (2017)](https://arxiv.org/abs/1710.06068), "Data analysis recipes: Using Markov Chain Monte Carlo"
+- An [emcee](https://emcee.readthedocs.io/en/stable/) tutorial on [Fitting a model to data](https://emcee.readthedocs.io/en/stable/tutorials/line/)
+- An [nDspec](https://ndspec.readthedocs.io/en/latest/index.html) [example fit](https://ndspec.readthedocs.io/en/latest/fit_psd.html#)
+- A [SpectralFitting.jl](https://github.com/JuliaAstro/SpectralFitting.jl) [MCMC walkthrough](https://juliaastro.org/SpectralFitting/stable/walkthrough/#MCMC)
+
 ## XSPEC
 
 - Many astronomers use XSPEC for fitting spectra. Here's an example walkthrough for loading some XMM data and fitting it with a simple absorbed power-law model.
@@ -71,3 +84,6 @@ Not a great fit, but this shows that your data extraction and XSPEC are working.
 
 Fergus Baker has been leading the development of [SpectralFitting.jl](https://github.com/JuliaAstro/SpectralFitting.jl) that is a Julia-based spectral fitting package. I'll add some more information here soon, but in the meantime you can look at the [documentation](https://juliaastro.org/SpectralFitting/stable/).
 
+## nDspec
+
+Another options is [nDspec](https://ndspec.readthedocs.io/en/latest/index.html) which is a Python based fitting package.
