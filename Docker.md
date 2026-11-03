@@ -4,6 +4,8 @@ There are a number of astronomical software packages that are available as Docke
 
 ## HEASoft 6.33.2
 
+> **Note:** I currently use the native Mac and Linux versions of HEASOFT, so the following instructions are out of date but might still be useful, so I am leaving them here.
+
 - HEASsoft is a package of High Energy Astrophysics Software used for the extraction, reduction, and analysis of X-ray data.
 - The current version of HEASoft is 6.33.2 (22 April 2024).
 - More information can be found on the [HEASoft & Docker](https://heasarc.gsfc.nasa.gov/lheasoft/docker.html). This pages says, "Note that the HEASARC CALDB has been set up in your environment using the remote setting".
