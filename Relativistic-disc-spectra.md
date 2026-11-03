@@ -8,7 +8,7 @@ X-ray spectral fitting can also be used to test if the Kerr metric, used to desc
 
 ### Gradus
 
-You can use the [Gradus.jl](https://github.com/astro-group-bristol/Gradus.jl) relativistic ray tracing software to model the effects of General Relativity on the emission spectra from the accretion disc. This is written in [[Julia]] with accompanying [instructions](https://astro-group-bristol.github.io/Gradus.jl/dev/). Gradus is quiet general and can work with many different spacetimes, disc geometries, and corona geometries. More details in [Baker & Young (2025)](https://ui.adsabs.harvard.edu/abs/2026MNRAS.545f1770B).
+You can use the [Gradus.jl](https://github.com/astro-group-bristol/Gradus.jl) relativistic ray tracing software to model the effects of General Relativity on the emission spectra from the accretion disc. This is written in [[Julia]] with accompanying [instructions](https://astro-group-bristol.github.io/Gradus.jl/dev/). Gradus is quiet general and can work with many different spacetimes, disc geometries, and corona geometries. More details in [Baker & Young (2026)](https://ui.adsabs.harvard.edu/abs/2026MNRAS.545f1770B).
 
 > **Note:** if you run into an `ERROR: cannot find name corresponding to UUID` please see [this issue](https://github.com/astro-group-bristol/Gradus.jl/issues/221), as you need to fix the General Julia registry.
 
@@ -22,7 +22,7 @@ One of the most well established models of relativistically blurred reflection i
 
 ## Papers
 
-- [Baker & Young (2025)](https://ui.adsabs.harvard.edu/abs/2026MNRAS.545f1770B), "GRADUS.JL: spacetime-agnostic general relativistic ray-tracing for X-ray spectral modelling"
+- [Baker & Young (2026)](https://ui.adsabs.harvard.edu/abs/2026MNRAS.545f1770B), "GRADUS.JL: spacetime-agnostic general relativistic ray-tracing for X-ray spectral modelling"
 - [Bambi (2022)](https://ui.adsabs.harvard.edu/abs/2022arXiv221005322B), "Testing Gravity with Black Hole X-Ray Data"
 - [Garcia & Kallman (2010)](https://ui.adsabs.harvard.edu/abs/2010ApJ...718..695G/abstract), "X-ray Reflected Spectra from Accretion Disk Models. I. Constant Density Atmospheres"
 - [Garcia et al. (2013)](https://ui.adsabs.harvard.edu/abs/2013ApJ...768..146G/abstract), "X-Ray Reflected Spectra from Accretion Disk Models. III. A Complete Grid of Ionized Reflection Calculations"
