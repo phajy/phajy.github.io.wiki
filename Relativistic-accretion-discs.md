@@ -15,3 +15,22 @@ Above the accretion disc is a very hot, tenuous corona, that must be continuousl
 - "Supermassive Black Holes in X-Rays: From Standard Accretion to Extreme Transients" by [Kara and García (2025)](https://ui.adsabs.harvard.edu/abs/2025ARA%26A..63..379K/abstract)
 - "Fluorescent iron lines as a probe of astrophysical black hole systems" by [Reynolds and Nowak (2003)](https://ui.adsabs.harvard.edu/abs/2003PhR...377..389R/abstract)
 - "Measuring Black Hole Spin Using X-Ray Reflection Spectroscopy" by [Reynolds (2014)](https://ui.adsabs.harvard.edu/abs/2014SSRv..183..277R)
+
+## Innermost Stable Cicular Orbit (ISCO)
+
+An important radius in the accretion disc is the Innermost Stable Circular Orbit (ISCO).
+
+<!-- placeholder for more text -->
+
+Here are some interesting papers:
+
+- [Cunningham (1975)](https://ui.adsabs.harvard.edu/abs/1975ApJ...202..788C), "The effects of redshifts and focusing on the spectrum of an accretion disk around a Kerr black hole", has a ncie description of how to calculate the red/blueshifts from an accretion disc as well as the disc four-velocity inside and outside the ISCO.
+- [Mummery et al. (2025)](https://ui.adsabs.harvard.edu/abs/2025MNRAS.544.2880M), "A rapid black hole spin or emission from the plunging region?", is one (of several) papers that considers emission from within the ISCO.
+
+## More exotic spacetimes / tests of Kerr metric
+
+<!-- placeholder for more text -->
+
+Here are some interesting papers:
+
+- [Mummery & Ingram (2024)](https://ui.adsabs.harvard.edu/abs/2024MNRAS.528.2015M), "Reflecting on naked singularities: iron line fitting as a probe of the cosmic censorship conjecture".
