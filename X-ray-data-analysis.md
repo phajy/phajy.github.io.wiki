@@ -82,6 +82,10 @@ Not a great fit, but this shows that your data extraction and XSPEC are working.
 
 ### Various tips and tricks
 
+#### Parallel
+
+The [parallel](https://heasarc.gsfc.nasa.gov/docs/software/xspec/manual/node80.html) command might pe particularly useful when doing MCMC fits, running `steppar` (see below), and other computationaly intensive XSPEC tasks.
+
 #### Contour plots of confidence intervals
 
 You can use `steppar` to create a 2D grid that can be used to plot confidence countours. For example, to produce a confidence contour plot of parameter 1 versus parameter 2: step parameter 1 from 1.0 to 10.0 with 20 steps and parameter 2 from 0.1 to 1.0 with 10 steps
