@@ -80,6 +80,19 @@ You should get a plot like this
 
 Not a great fit, but this shows that your data extraction and XSPEC are working.
 
+### Various tips and tricks
+
+#### Contour plots of confidence intervals
+
+You can use `steppar` to create a 2D grid that can be used to plot confidence countours. For example, to produce a confidence contour plot of parameter 1 versus parameter 2: step parameter 1 from 1.0 to 10.0 with 20 steps and parameter 2 from 0.1 to 1.0 with 10 steps
+
+```
+steppar 1 1.0 10.0 20 2 0.1 1.0 10
+plot contour
+```
+
+See also the [steppar](https://heasarc.gsfc.nasa.gov/docs/software/xspec/manual/XSsteppar.html) and [plot](https://heasarc.gsfc.nasa.gov/docs/software/xspec/manual/node145.html) instructions (the latter perhaps being the most useful to look at here).
+
 ## SpectralFitting.jl
 
 Fergus Baker has been leading the development of [SpectralFitting.jl](https://github.com/JuliaAstro/SpectralFitting.jl) that is a Julia-based spectral fitting package. See the [documentation](https://juliaastro.org/SpectralFitting/stable/).
